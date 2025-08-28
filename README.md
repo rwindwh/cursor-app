@@ -1,0 +1,2 @@
+# cursor-app
+no info
